@@ -1,0 +1,64 @@
+
+ Mobile Menu
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+});
+
+// Close menu after clicking a link
+document.querySelectorAll("#navLinks a").forEach(link => {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+    });
+});
+/* contact */
+// Contact Form
+const contactForm = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
+
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    formMessage.textContent =
+        "Thank you! Your form has been filled successfully.";
+
+    formMessage.style.color = "#38bdf8";
+
+    contactForm.reset();
+});
+/* theame ko dark */
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", function() {
+
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        themeBtn.textContent = "🌙 Dark Mode";
+    } else {
+        themeBtn.textContent = "☀️ Light Mode";
+    }
+
+});
+/* contact button  */
+<script>
+function sendWhatsApp(){
+    let neme = document.getElementByld("name").value;
+    let message = document.getELementByld("message").value;
+    if (!name || ! email || !message){
+        alert("Please fill all details");
+        return;
+    }
+    let phone ="9792752839";
+    let text ='Name:${name}
+    Email:${email}
+    Messege:${messege}';
+    window.open(
+        "https://wa.me/"+ phone +"? text="+
+        encodeURIComonent(text),"_blank"
+
+    );
+}
+</script>
