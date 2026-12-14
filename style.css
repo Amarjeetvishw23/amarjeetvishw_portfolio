@@ -353,4 +353,359 @@ footer {
         width: 200px;
         height: 200px;
     }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: white;
+    color: rgb(35, 35, 35);
+}
+
+/* Navbar */
+header {
+    background: #8d8f93;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+}
+.navbar h2{
+    color:white;
+     font-family: "Montserrat", sans-serif;
+font-style:oblique 10deg;
+text-align: start;
+float: inline-start;
+}
+
+
+.logo {
+    color: #38bdf8;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Home */
+.hero {
+    max-width: 1100px;
+    min-height: 500px;
+    margin: auto;
+    padding: 70px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-text {
+    max-width: 600px;
+}/
+/* dark mode */
+.light-mode {
+    background: white;
+    color: black;
+}
+
+.light-mode .section p {
+    color: #333;
+}
+
+.light-mode header,
+.light-mode footer {
+    background: #eeeeee;
+}
+
+.light-mode .navbar a {
+    color: black;
+}
+/* hero section */
+.welcome {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero h2 {
+    margin-bottom: 20px;
+    color: #3c3e3f;
+}
+
+.hero p {
+    line-height: 1.7;
+    color: #373839;
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    width: 380px;
+    height: 380px;
+    border-radius:50%;
+    object-fit:cover;
+    border: 5px solid #a5b1b7;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #0284c7;
+    color: rgb(64, 63, 63);
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+.outline {
+    background: transparent;
+    border: 1px solid #38bdf8;
+}
+
+/* Common Sections */
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section p {
+    line-height: 1.8;
+    color:black;
+    margin-bottom: 12px;
+}
+
+/* Skills */
+.skills-container,
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #141516;
+    padding: 20px 35px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    color: white;
+}
+
+/* Projects */
+.project-card {
+    background: #303236;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+    border: 1px solid #334155;
+    color: white;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.project-container p{
+    color:white;
+}
+
+/* Contact */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+  <style>
+        .contact-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 10px;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .contact-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 10px;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .whatsapp {
+            background-color: #25D366;
+        }
+
+        .email {
+            background-color: #007bff;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.8;
+        }
+.social-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 8px;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .whatsapp {
+            background-color: #25D366;
+        }
+
+        .email {
+            background-color: #0f65c0;
+        }
+
+        .contact-btn:hover {
+            opacity: 10;
+        }
+        .instagram {
+            background: #E1306C;
+        }
+
+        .linkedin {
+            background: #0077B5;
+        }
+
+        .github {
+            background: #24292e;
+        }
+
+        .twitter {
+            background: #000000;
+        }
+
+        .telegram {
+            background: #0088cc;
+        }
+
+    </style>
+
+input,
+textarea {
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #17243a;
+    color: white;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+footer {
+    background: #111a2e;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar ul {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #111a2e;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+    }
 }
